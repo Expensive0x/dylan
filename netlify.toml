@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp 'tattoo-studio (1).html' dist/index.html"
+  publish = "dist"
